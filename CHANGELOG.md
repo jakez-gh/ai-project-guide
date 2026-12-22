@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Clarify configurable guide sources and the preserved per-target IDE rule override workflow for #49.
+- Allow Project Manager-authorized code review in the current Copilot session, with accurate reviewer and scope disclosure.
 
 ## [0.22.30] - 2026-12-09
 
